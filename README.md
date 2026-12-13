@@ -4,6 +4,8 @@
 
 ## 如何配置
 
+从零开始请读：[Windows 安装与上手指南](QUICKSTART.zh-CN.md)。已有环境可直接看下方配置。
+
 1. 从 [Strata Releases](https://github.com/Niko1221/Strata/releases)、[Unsloth GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/tree/main/UD-IQ3_S) 和 [RadixArk DFlash2](https://huggingface.co/RadixArk/Qwen4-35B-A3B-Dflash2) 获取相应组件。使用原版 Strata 的 Qwen4 GGUF 转换/打包流程：保留 PLE 第二分片，准备可供 `--native` 使用的 trunk GGUF、密集张量 pack 和 tokenizer。此处不重新分发权重、第三方程序或打包产物；上游组件各自适用原许可。
 2. 准备 Strata 兼容的 DFlash2 pack 及 draft vocab。实测 pack 为 **222,655,488 字节**，SHA-256 为 `5998c27230a728413d0011a3f9522ea9f856b1ccd8d7f078c4a3335b62ff008b`（选择器量化版本）。使用不同 pack 或专家初始分布，跑分不会完全复现。专家 profile 用自己机器和语料生成；该项可省略，但不能把省略后的结果称为完全相同配置。此仓库不是一键安装器。
 3. 在仓库目录运行（每个路径替换为你的本地文件）：
@@ -39,4 +41,5 @@ python -X utf8 "完整路径/terminal/serve/server.py" --engine strata --config 
 ## 结论
 
 保留 **350K 日用档**。更大窗口证明了容量，但在这次创作验收里没有替代日用版。公开内容不包含个人路径、账户设置、聊天、密钥、模型文件或参考素材。
+
 
