@@ -1,0 +1,9 @@
+*.gguf
+*.pack
+*.bin
+*.safetensors
+*.log
+.env*
+*.secret
+daily350.json
+__pycache__/
