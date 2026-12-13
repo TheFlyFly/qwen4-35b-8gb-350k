@@ -21,6 +21,8 @@ python -X utf8 "完整路径/terminal/serve/server.py" --engine strata --config 
 
 ## 测试结果
 
+完整表格见：[各场景 Prefill、Decode 与低／中／高同题测试](BENCHMARKS.zh-CN.md)。
+
 | 场景 | 350K 日用档 | 450K 实验档 | 512K 实验档 |
 |---|---:|---:|---:|
 | 实际长文输入 | 349,918 | 443,288 | 500,111 |
@@ -41,5 +43,6 @@ python -X utf8 "完整路径/terminal/serve/server.py" --engine strata --config 
 ## 结论
 
 保留 **350K 日用档**。更大窗口证明了容量，但在这次创作验收里没有替代日用版。公开内容不包含个人路径、账户设置、聊天、密钥、模型文件或参考素材。
+
 
 

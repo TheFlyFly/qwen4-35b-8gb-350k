@@ -1,0 +1,10 @@
+case,effort,prompt_tokens,cached_tokens,completion_tokens,reasoning_tokens,prefill_tps,decode_tps,first_reasoning_s,first_visible_s,wall_s,finish,correct
+inclusion-crt,low,96,0,822,618,115.2,144.6,0.866,5.155,6.535,stop,False
+inclusion-crt,medium,96,0,928,721,206.9,152.8,0.484,4.975,6.54,stop,False
+inclusion-crt,high,96,92,873,660,120.8,160.9,0.053,3.94,5.463,stop,False
+routes,medium,66,0,1947,1750,133.5,139.5,0.515,12.862,14.455,stop,False
+routes,high,66,62,1916,1688,123.5,130.2,0.054,12.962,14.751,stop,False
+routes,low,66,0,863,705,140.1,124.5,0.493,6.108,7.405,stop,False
+nested-list,high,105,0,623,584,149.0,123.1,0.727,5.465,5.77,stop,False
+nested-list,low,105,0,425,386,231.9,130.7,0.485,3.42,3.721,stop,False
+nested-list,medium,105,0,494,453,227.1,127.1,0.481,3.998,4.353,stop,True
